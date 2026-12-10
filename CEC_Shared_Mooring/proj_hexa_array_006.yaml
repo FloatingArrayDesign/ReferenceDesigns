@@ -1,3 +1,8 @@
+# Hexagon array shared mooring design for the Humboldt-NE lease area
+# Developed by the National Laboratory of the Rockies (NLR)
+# for the California Energy Commission (CEC) project titled 
+# "Comprehensive Shared-Mooring Solutions to Minimize the Cost, Risk, and Footprint of GW-Scale Floating Wind Farms"
+
 site:
   seabed:
     x: [-10001.0, 0.0, 20000.0]

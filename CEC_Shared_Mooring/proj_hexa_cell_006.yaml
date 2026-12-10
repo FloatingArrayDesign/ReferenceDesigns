@@ -1,3 +1,8 @@
+# Hexagon unit cell shared mooring design
+# Developed by the National Laboratory of the Rockies (NLR)
+# for the California Energy Commission (CEC) project titled 
+# "Comprehensive Shared-Mooring Solutions to Minimize the Cost, Risk, and Footprint of GW-Scale Floating Wind Farms"
+
 site:
   seabed:
     x: [-10001.0, 0.0, 20000.0]
@@ -1409,10 +1414,11 @@ mooring_connector_types: {}
 anchor_types:
   a_1:
     type: suction
-    D: 3.0729089649229437
-    L: 18.43691974339587
-    zlug: 12.291279828930579
-    mass: 105177.9892625798
+    D: 4.2
+    L: 25.2
+    t: 26.25
+    zlug: 12.25
+    mass: 68088.82
 cables: []
 dynamic_cable_configs: {}
 cable_types: {}
